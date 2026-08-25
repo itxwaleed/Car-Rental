@@ -1,0 +1,40 @@
+name: Car_Rentals_App
+description: Premium car rental app powered by CarTrawler
+publish_to: none
+version: 3.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # WebView
+  webview_flutter: ^4.13.1
+  webview_flutter_android: ^4.3.0
+  webview_flutter_wkwebview: ^3.17.0
+
+  # Typography
+  google_fonts: ^8.1.0
+
+  # Animations
+  flutter_animate: ^4.5.0
+  lottie: ^3.3.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Storage
+  shared_preferences: ^2.5.5
+
+  # Utilities
+  url_launcher: ^6.3.2
+  share_plus: ^13.2.0
+
+flutter:
+  uses-material-design: true
